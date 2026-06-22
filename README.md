@@ -1,4 +1,4 @@
-# Project Name
+# Big Data ETL & Recommendation System for E-commerce
 
 ## Overview
 
