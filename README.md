@@ -1,4 +1,4 @@
-# Big Data ETL & Recommendation System for E-commerce
+# Big Data ETL for E-commerce
 
 ## Overview
 
